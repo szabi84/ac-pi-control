@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# SQLite databases (in data/)
+data/*.sqlite
+data/*.sqlite3
+data/*.db
+data/*.db-*
+data/*.sqlite-*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+

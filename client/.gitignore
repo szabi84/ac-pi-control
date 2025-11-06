@@ -1,0 +1,27 @@
+# Logs
+logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Build output (Vite)
+dist/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
